@@ -207,6 +207,11 @@ def api_stream() -> Response:
     )
 
 
+# Render / Gunicorn par bot ko auto-start karne ke liye
+try:
+    bot_manager.start()
+except Exception as e:
+    print(f"Bot auto-start error: {e}")
 if __name__ == "__main__":
     print("AK Pixel Deals Auto-Cloner & Affiliate Replacer running at http://localhost:5000")
     app.run(host="127.0.0.1", port=5000, debug=False, threaded=True)
