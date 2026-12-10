@@ -1,0 +1,36 @@
+{
+  "api_id": "39136676",
+  "api_hash": "d5b85ec0140a4e3574700dab4c35a411",
+  "phone_number": "+919373415434",
+  "source_channels": [
+    "@DEALS",
+    "@SHOPPING_DEAL_OFFERSS",
+    "@OZSUPPORTS_BOT"
+  ],
+  "target_channel": "@MKPIXELDEALS",
+  "amazon_tag": "mkpixel-21",
+  "earnkaro_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YjA2ZmFjNTNmMTU2NDg3M2M4Mjc0NjciLCJlYXJua2FybyI6IjU4MDk4NjAiLCJpYXQiOjE3OTY2MjU4OTZ9.Xmyg7GlWU0zT_lD7Sexl5jtZYNXUPcgE6H2chmC7oJw",
+  "earnkaro_endpoint": "https://ekaro-api.affiliaters.in/api/converter/public",
+  "non_amazon_fallback": "skip",
+  "append_footer": true,
+  "channel_footer": "Join @MAPIXELDEALS for more loot!",
+  "strip_source_mentions": true,
+  "require_product_link": true,
+  "blacklist_keywords": [
+    "rummy",
+    "betting",
+    "telegram.me/joinchat",
+    "t.me/joinchat",
+    "casino",
+    "teen patti",
+    "dream11",
+    "fantasy",
+    "18+",
+    "loan app",
+    "gambling",
+    "satta"
+  ],
+  "delay_min": 5,
+  "delay_max": 15,
+  "dedupe_hours": 72
+}
